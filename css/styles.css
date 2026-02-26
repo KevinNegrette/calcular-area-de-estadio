@@ -1,0 +1,16 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;    
+}
+
+input{
+    border-radius: 6px;
+    padding: 10px;
+    margin: 10px;
+}
+
+button{
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 6px;
+}
